@@ -1,1 +1,16 @@
 __pycache__/
+# secrets / local env
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+token*.json
+# build / IDE
+target/
+build/
+node_modules/
+.idea/
+*.iml
+.vscode/
+.DS_Store
